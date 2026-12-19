@@ -1,6 +1,6 @@
 <a href="https://yusufyunus.com"><img src="./assets/header.svg" width="100%" alt="Yusuf Mohammad Yunus. Software engineer who designs. Python, full-stack, data and machine learning, QA and systems testing."></a>
 
-<img src="./assets/terminal.svg" width="100%" alt="An animated terminal. whoami: Yusuf Mohammad Yunus, final-year CS at IIUM, Kuala Lumpur. Projects: UnTune, Harbor, StokLah, Zakat Fitrah, Emotion Detector, Quizy. Status: open to a 6-month internship from February 2027.">
+<img src="./assets/whoami.svg" width="100%" alt="An animated terminal. whoami: Yusuf Mohammad Yunus, final-year CS at IIUM, Kuala Lumpur. Projects: UnTune, Harbor, StokLah, Zakat Fitrah, Emotion Detector, Quizy. Status: open to a 6-month internship from February 2027.">
 
 <h2 align="center">Hi 👋, I'm Yusuf</h2>
 
@@ -171,5 +171,5 @@ Led a 23-member committee through 7 events in a year.
 </table>
 
 <p align="center">
-  <a href="https://yusufyunus.com"><img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by."></a>
+  <a href="https://yusufyunus.com"><img src="./assets/thanks.svg" width="100%" alt="Thanks for stopping by."></a>
 </p>
